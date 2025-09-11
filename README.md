@@ -47,6 +47,7 @@ The goal was to make PCB design accessible to beginners and give them **practica
 
 ## 📂 Repository Structure
 - **PPTs/** → Lecture slides used during the sessions  
+- **Library/** → Custom Eagle component library made for students use for workshop projects.   
 - **images/** → Photographs from the workshops and student projects  
 - **README.md** → This overview  
 
